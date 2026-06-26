@@ -49,7 +49,7 @@ export default function ZooHome() {
           </p>
           <a
             href="#explore"
-            className="bg-gradient-to-r from-emerald-400 via-teal-600 to-emerald-900 bg-[length:200%_auto] animate-gradient-x font-bold not-italic text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-[#057a7c] transition-all shadow-xl hover:scale-105 active:scale-95"
+            className="bg-gradient-to-red from-emerald-400 via-teal-600 to-emerald-900  animate-gradient-x text-bold not-italic text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-[#057a7c] transition-all shadow-xl hover:scale-105 active:scale-95"
           >
             Start Exploring
           </a>
@@ -75,7 +75,7 @@ export default function ZooHome() {
 
           <h2 className="text-3xl md:text-5xl font-serif italic leading-tight text-slate-800 animate-in fade-in slide-in-from-bottom-8 duration-1000">
             {"Until one has loved an animal, a part of one's soul remains"}
-            <span className="pl-2 relative inline-block text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-teal-500 to-emerald-600 bg-[length:200%_auto] animate-gradient-x font-bold not-italic">
+            <span className="pl-2 relative inline-block text-transparent bg-clip-text bg-gradient-to-red from-emerald-600 via-teal-500 to-emerald-600 bg-size[length:200%_auto] animate-gradient-x font-bold not-italic">
               unawakened.
             </span>
           </h2>
@@ -124,7 +124,7 @@ export default function ZooHome() {
               <h3 className="text-2xl font-black text-[#079597] uppercase tracking-tighter">
                 {category.title}
               </h3>
-              <div className="h-[2px] flex-1 bg-gray-100" />
+              <div className="h-0.5 flex-1 bg-gray-100" />
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
